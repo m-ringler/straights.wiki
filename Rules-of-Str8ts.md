@@ -1,6 +1,6 @@
 <h1 id="BasicRulesOfStr8ts">Basic Rules of Str8ts</h1>
 
-A Str8ts grid is a square grid of `n x n` **fields**. The fields are either black or white, and initially either blank or filled with a single number (= known). All fields are fixed (not editable) except the blank (= unknown) white fields. Initially, the unknown white fields can have any value in the range `1 .. n`.
+A Str8ts grid is a square grid of `n x n` **fields**. The fields are either black or white, and initially either blank or filled with a single number. A numbered white field is a known white field, a blank white field is an unknown white field. Initially, the unknown white fields can have any value in the range `1 .. n`. Only the unknown white fields can be edited, all other fields are fixed.
 
 The goal of the game is to solve the unknown white fields; that is, to reduce the possible values of each white field to a single value. A grid always has a solution; usually a unique solution. We will not use the uniqueness of the solution for our simplification rules below.
 
