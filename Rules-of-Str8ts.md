@@ -18,7 +18,7 @@ A solved block of `k` solved fields consists of exactly `k` consecutive numbers,
 
 <h3 id="ColumnNoDuplicateNumbers">No Duplicate Numbers</h3>
 
-In grid of size `n`, a solved column (or row) may contain each of the numbers `1 .. n` at most once. It may not contain any other numbers.
+In a grid of size `n`, a solved column (or row) may contain each of the numbers `1 .. n` at most once. It may not contain any other numbers.
 
 <h1>Derived Simplfication Rules</h1>
 
