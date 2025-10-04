@@ -18,11 +18,15 @@ A solved block of `k` solved fields consists of exactly `k` consecutive numbers,
 
 <h3 id="ColumnNoDuplicateNumbers">No Duplicate Numbers</h3>
 
-In a size `n` grid, a solved column (or row) may contain each of the numbers `1 .. n` at most once. It may not contain any other numbers.
+In grid of size `n`, a solved column (or row) may contain each of the numbers `1 .. n` at most once. It may not contain any other numbers.
+
+<h1>Derived Simplfication Rules</h1>
+
+The following derived [block rules](#derived-block-rules) and [column rules](#derived-column-rules) can be used to solve a str8ts grid, they are derived from the [basic game rules](#BasicRulesOfStr8ts).
 
 <h2>Notation</h2>
 
-In the examples below, we omit black blank fields, as they are merely block delimiters.
+We omit black blank fields, as they are merely block delimiters.
 
 A (white or known black) *field* is written as a box filled with its remaining possible values:
 
@@ -48,17 +52,13 @@ A *column* (or row) is written as a sequence of blocks separated by blanks:
 └─────┴─────┘ └───┘ └─────┴─────┘
 ~~~
 
-<h1>Derived Simplfication Rules</h1>
-
-The following rules can be derived from the [basic game rules](#BasicRulesOfStr8ts).
-
-<h2>Block Rules</h2>
+<h2 id="derived-block-rules">Block Rules</h2>
 
 <h3 id="BlockMinimumAndMaximum">Minimum and Maximum</h3>
 
 <h4>Applicable if</h4>
 
-In a size `k` block,
+In a block of size `k`,
 
 * the mimimum of the possible values of field `F` is `ṃ`,
 and another field `G` in the same block has a value `v` with `v ≤ ṃ - k`.
@@ -134,7 +134,7 @@ This rule follows directly from the [consecutive numbers rule](#BlockConsecutive
 
 <h4>Applicable if</h4>
 
-Within a block there is a field `F` with exactly two remaining possible values, and the difference between these values is greater than or equal to the number of fields in the block.
+Within a block, there is a field `F` with exactly two remaining possible values, and the difference between these values is greater than or equal to the number `k` of fields in the block.
 
 <h4>Simplification</h4>
 
@@ -158,7 +158,6 @@ becomes
 
 <h4>Proof</h4>
 
-Let the number of fields in the block be `k`.
 Let the two values of the field `F` be `a` and `b`, with `b ≥ a + k`.
 
 Assume that another field `G` has the value `a` when solved. Then
@@ -171,6 +170,7 @@ So we have a contradiction and our assumption must be wrong.
 The proof for `b` is analogous.
 
 <h3 id="BlockDisjunctSubsets">Disjunct Subsets</h3>
+
 <h4>Applicable if</h4>
 
 * The remaining possible numbers of all fields in a block of size `k` form two or more disjunct subsets,
@@ -193,7 +193,7 @@ The numbers in `S1` kann be removed from all fields in the block.
 with disjunct subsets
 
 ~~~txt
-S1 = { 3, 4 }, S2 = { 6, 7, 9 }
+S1 = { 3, 4 }, S2 = { 6, 7, 8, 9 }
 ~~~
 
 becomes
@@ -246,12 +246,40 @@ becomes
 
 We assume that one of the `N` fields with values from `C` has a value `v ∉ C` when solved. Then there remain `N - 1` possible fields where we can put the `N` elements of `C`, so one of the elements of `C` cannot be part of the solution. But we know that all the values in `C` are part of the solution. So, we have a contradiction and the assumption must be wrong.
 
-<h2>Column/Row Rules</h2>
+<h2 id="derived-column-rules">Column Rules</h2>
 
-<h3 id="ColumnConsistentRanges">ColumnConsistentRanges</h3>
+<h3 id="ColumnRemoveSolvedNumbers">Remove Solved Numbers</h3>
 
-<h3 id="ColumnNFieldsWithNNumbers">ColumnNFieldsWithNNumbers</h3>
+<h4>Applicable if</h4>
 
-<h3 id="ColumnRemoveForeignRanges">ColumnRemoveForeignRanges</h3>
+The value `a` of a solved field `F` occurs in another (unsolved) field `G` in the same column.
 
-<h3 id="ColumnRemoveSolvedNumbers">ColumnRemoveSolvedNumbers</h3>
+<h4>Simplification</h4>
+
+The value `a` can be removed from the unsolved field `G`.
+
+<h4>Example</h4>
+
+~~~txt
+┌───────┬─────┐ ┌───┐ ┌─────┬─────┐
+│ 1 5 7 │ 2 8 │ │ 5 │ │ 2 6 │ 3 7 │
+└───────┴─────┘ └───┘ └─────┴─────┘
+~~~
+
+becomes
+
+~~~txt
+┌─────┬─────┐ ┌───┐ ┌─────┬─────┐
+│ 1 7 │ 2 8 │ │ 5 │ │ 2 6 │ 3 7 │
+└─────┴─────┘ └───┘ └─────┴─────┘
+~~~
+
+<h4>Proof</h4>
+
+This rule is a direct consequence of the [no duplicate numbers rule](#ColumnNoDuplicateNumbers).
+
+<h3 id="ColumnRemoveForeignRanges">Remove Foreign Ranges</h3>
+
+<h3 id="ColumnNFieldsWithNNumbers">N Fields With N Numbers</h3>
+
+<h3 id="ColumnConsistentRanges">Consistent Ranges</h3>
