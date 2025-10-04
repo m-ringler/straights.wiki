@@ -209,6 +209,8 @@ This rule follows directly from the [consecutive numbers](#BlockConsecutiveNumbe
 
 <h3 id="BlockNFieldsWithNValuesInCertainRange">N Fields with N Values in Certain Range</h3>
 
+<h4>Applicable if</h4>
+
 * In a block, there is a set `C` of `N` distinct numbers that occur on exactly `N` fields.
 
 * All numbers of `C` must occur in the solved block because they are in the <span id="certain-range">set intersection of all remaining possible solutions (= the *certain range* of the block)</span>.
