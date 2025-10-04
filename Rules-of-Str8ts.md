@@ -204,11 +204,14 @@ becomes
 └───────┴─────┴─────┘
 ~~~
 
+<h4>Proof</h4>
+This rule follows directly from the [consecutive numbers](#BlockConsecutiveNumbers) rule.
+
 <h3 id="BlockNFieldsWithNValuesInCertainRange">N Fields with N Values in Certain Range</h3>
 
 * In a block, there is a set `C` of `N` distinct numbers that occur on exactly `N` fields.
 
-* All numbers of `C` must occur in the solved block because they are in the set intersection of all remaining possible solutions (= the certain range of the block).
+* All numbers of `C` must occur in the solved block because they are in the <span id="certain-range">set intersection of all remaining possible solutions (= the *certain range* of the block)</span>.
 
 <h4>Simplification</h4>
 
@@ -279,6 +282,40 @@ becomes
 This rule is a direct consequence of the [no duplicate numbers rule](#ColumnNoDuplicateNumbers).
 
 <h3 id="ColumnRemoveForeignRanges">Remove Foreign Ranges</h3>
+
+<h4>Applicable if</h4>
+
+In a column, there are two blocks `B` and `D`. A field `F` in `D` contains a number `v` from the [certain range](#certain-range) `C` of `B`.
+
+<h4>Simplification</h4>
+
+The number `v` can be removed from `F`.
+
+<h4>Example</h4>
+
+~~~txt
+┌───────┬─────┐ ┌─────┐ ┌─────────────┬───────────┐
+│ 3 4 5 │ 3 4 │ │ 6 4 │ │ 1 3 4 5 6 7 │ 1 3 4 6 7 │
+└───────┴─────┘ └─────┘ └─────────────┴───────────┘
+~~~
+
+where the first block has certain range
+
+~~~txt
+C = { 4 }
+~~~
+
+becomes
+
+~~~txt
+┌───────┬─────┐ ┌───┐ ┌───────────┬─────────┐
+│ 3 4 5 │ 3 4 │ │ 6 │ │ 1 3 5 6 7 │ 1 3 6 7 │
+└───────┴─────┘ └───┘ └───────────┴─────────┘
+~~~
+
+<h4>Proof</h4>
+
+Because of the [no duplicate numbers rule](#ColumnNoDuplicateNumbers),`v` cannot occur in two solved fields. It must occur in the solution of `B`, `F` is not in `B`, therefore `v` cannot be part of the solution of `F`.
 
 <h3 id="ColumnNFieldsWithNNumbers">N Fields With N Numbers</h3>
 
