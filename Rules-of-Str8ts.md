@@ -12,7 +12,7 @@ A complete column or row of fields in the grid forms a vertical or horizontal **
 
 <h3 id="BlockConsecutiveNumbers">Consecutive Numbers</h3>
 
-A solved block of `k` solved fields consists of exactly `k` consecutive numbers, i. e. all numbers `v` with `a ≤ v < a + k` in any order, for some `a`.
+A solved block of `k` solved fields consists of exactly `k` consecutive numbers, i. e. all numbers `v` with `a ≤ v < a + k` in any order, for some number `a`.
 
 <h2>Column Rule</h2>
 
