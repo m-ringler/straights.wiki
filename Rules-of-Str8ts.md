@@ -205,6 +205,7 @@ becomes
 ~~~
 
 <h4>Proof</h4>
+
 This rule follows directly from the [consecutive numbers](#BlockConsecutiveNumbers) rule.
 
 <h3 id="BlockNFieldsWithNValuesInCertainRange">N Fields with N Values in Certain Range</h3>
