@@ -180,7 +180,7 @@ i. e. there are gaps in these numbers.
 
 <h4>Simplification</h4>
 
-The numbers in `S1` kann be removed from all fields in the block.
+The numbers in `S1` can be removed from all fields in the block.
 
 <h4>Example</h4>
 
