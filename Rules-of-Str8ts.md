@@ -364,7 +364,7 @@ Then because of the [no duplicates rule](#ColumnNoDuplicateNumbers), `v` cannot 
 
 <h4>Definitions</h4>
 
-For a block `Bi` with more possible values than the number of fields `bi` in the block,
+For a block `Bi` with `bi` fields,
 
 * we define the set of remaining possible values `Vi` as the union of the remaining possible values of all fields in the block, and
 * we define the set of possible solution ranges `Ri` as the set of all integer intervals of length `bi` that are contained as subsets in `Vi`, and
