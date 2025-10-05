@@ -22,7 +22,7 @@ In a grid of size `n`, a solved column (or row) may contain each of the numbers 
 
 <h1>Derived Simplfication Rules</h1>
 
-The following derived [block rules](#derived-block-rules) and [column rules](#derived-column-rules) can be used to solve a str8ts grid, they are derived from the [basic game rules](#BasicRulesOfStr8ts).
+The following [block rules](#derived-block-rules) and [column rules](#derived-column-rules) can be used to solve a str8ts grid, they are derived from the [basic game rules](#BasicRulesOfStr8ts).
 
 <h2>Notation</h2>
 
@@ -322,4 +322,99 @@ Because of the [no duplicate numbers rule](#ColumnNoDuplicateNumbers),`v` cannot
 
 <h3 id="ColumnNFieldsWithNNumbers">N Fields With N Numbers</h3>
 
+<h4>Applicable if</h4>
+
+Within a column, there are N (or fewer) fields whose remaining possible values form a set of N numbers.
+
+<h4>Simplification</h4>
+
+These N numbers can be removed from all other fields in the column.
+
+<h4>Example</h4>
+
+~~~txt
+┌───────┬─────┐ ┌─────┐ ┌───────────────┬───────────┐
+│ 3 4 6 │ 3 4 │ │ 6 3 │ │ 1 2 3 4 5 6 7 │ 1 3 4 6 7 │
+└───────┴─────┘ └─────┘ └───────────────┴───────────┘
+~~~
+
+where the first three fields have a set of three values
+
+~~~txt
+S = { 3, 4, 6 }
+~~~
+
+becomes
+
+~~~txt
+┌───────┬─────┐ ┌─────┐ ┌─────────┬─────┐
+│ 3 4 6 │ 3 4 │ │ 6 3 │ │ 1 2 5 7 │ 1 7 │
+└───────┴─────┘ └─────┘ └─────────┴─────┘
+~~~
+
+<h4>Proof</h4>
+
+Let `𝔉` be the set of the `N` fields with the `N` numbers, and `𝔑` be the set of `N` numbers. Both sets have `N` elements.
+
+Assume that another field `G ∉ 𝔉` has a value `v ∈ 𝔑` when solved.
+
+Then because of the [no duplicates rule](#ColumnNoDuplicateNumbers), `v` cannot be a solution for one of the fields in `𝔉`. So we only have `N - 1` possible solutions for `N` fields. This is a contradiction, and so our assumption must be wrong.
+
 <h3 id="ColumnConsistentRanges">Consistent Ranges</h3>
+
+<h4>Definitions</h4>
+
+For a block `Bi` with more possible values than the number of fields `bi` in the block,
+
+* we define the set of remaining possible values `Vi` as the union of the remaining possible values of all fields in the block, and
+* we define the set of possible solution ranges `Ri` as the set of all integer intervals of length `bi` that are contained as subsets in `Vi`, and
+* we define the set of consistent solution ranges `Ci` as the subset of those elements of `Ri` that are part of at least one mutually non-intersecting combination of solution ranges of all blocks in the column.
+* we define the consistency-refined value set `Wi` as the union of all consistent solution ranges `Ci`of block `Bi`.
+
+<h4>Applicable if</h4>
+
+Some of the possible values of the block `Bi` are not part of a consistent column solution.
+
+~~~txt
+Wi ≠ Vi
+~~~
+
+<h4>Simplification</h4>
+
+We can remove these values (all elements of `Vi \ Wi`) from block `Bi`.
+
+<h4>Example</h4>
+
+~~~txt
+ ┌─────────┬─────┬───────────┐ ┌─────────┬─────┐
+ │ 2 3 4 5 │ 4 6 │ 2 3 4 5 7 │ │ 5 6 7 8 │ 6 7 │ 
+ └─────────┴─────┴───────────┘ └─────────┴─────┘
+~~~
+
+The blocks have the ranges:
+
+~~~txt
+R1 = { [2, 4], [3, 5], [4, 6], [5, 7] }
+R2 = { [5, 6], [6, 7], [7, 8] }
+~~~
+
+We see that all the intervals in `R2` intersect with the `[5, 7]` interval. Therefore, the consistent solution ranges of block 1 are given by
+
+~~~txt
+C1 = R1 \ { [5, 7] } = { [2, 4], [3, 5], [4, 6] }
+~~~
+
+and the consistency-refined value set of block 1 is
+
+~~~txt
+
+W1 = ∪ C1 = [2, 6]
+~~~
+
+And we can remove the number 7 from the first block to get
+
+~~~txt
+┌─────────┬─────┬─────────┐ ┌─────────┬─────┐
+│ 2 3 4 5 │ 4 6 │ 2 3 4 5 │ │ 5 6 7 8 │ 6 7 │ 
+└─────────┴─────┴─────────┘ └─────────┴─────┘
+~~~
