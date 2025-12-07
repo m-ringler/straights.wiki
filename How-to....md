@@ -8,7 +8,7 @@ You can install Str8ts on a smartphone and play while you're on the move. The ap
 
 # How to share a partially solved Str8ts
 
-Sometimes you may want to share a partially solved Str8ts with someone else, or continue playing on another device, or save the current state of the solution before making a guess. You can do so using the 🔗 (Copy Link) button in the ❓ (About) dialog.
+Sometimes you may want to share a partially solved Str8ts with someone else, or continue playing on another device, or save the current state of the solution before making a guess. You can do so by using the 🔗 (Copy Link) button in the ❓ (About) dialog.
 
 <a href="https://youtu.be/Ao9vsimiKqQ" title="YouTube: Share Partially Solved Str8ts"><img width="421" height="214" alt="YouTube: Share Partially Solved Str8ts (Screenshot)" src="https://github.com/user-attachments/assets/187b47c1-b6c4-44c3-8cbd-4c55fe2d5390" /></a>
 
