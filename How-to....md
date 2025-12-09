@@ -1,6 +1,6 @@
 # Install Str8ts on an iPhone
 
-You can install Str8ts on a smartphone and play while you're on the move. The app does not need internet connectivity and works in flight mode. Open https://m-ringler.github.io/straights/ in Safari, click Share, and then Add to Home Screen.
+You can install Str8ts on a smartphone and play while you're on the move. The app does not need internet connectivity and works in flight mode. Open https://m-ringler.github.io/straights/ in Safari, click `Share`, and then `Add to Home Screen`.
 
 <a href="https://youtube.com/shorts/YcKXBwftHGU?feature=share" title="YouTube: Installing Str8ts on an iPhone" target="_YouTube"><img width="229" height="133" alt="YouTube: Installing Str8ts on an iPhone (Screenshot)" src="https://github.com/user-attachments/assets/fad969c5-8cd8-4a21-a9d4-91d582582305" /></a>
 
