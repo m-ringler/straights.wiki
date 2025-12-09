@@ -12,5 +12,5 @@ Sometimes you may want to share a partially solved Str8ts with someone else, or 
 
 # Toggle No/All Notes
 
-Sometimes it is easier to add notes to an empty field (this is the default), sometimes it is more convenient to remove notes from a field with all notes. You can toggle between the two formats of blank fields by double-tapping or - with a mouse - double-clicking on the field. Double-clicking does not change solved or partially solved fields.
+You can toggle between an empty field and a field filled with all numbers. Simply double-tap the field on a touchscreen or double-click it with a mouse. This action only applies to pristine (untouched) fields and will not affect solved or partially solved fields.
 
