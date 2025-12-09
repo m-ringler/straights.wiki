@@ -18,3 +18,6 @@ You can toggle between an empty field and a field filled with all numbers. Simpl
 <a href="https://youtube.com/shorts/YSdo2CCDZBM?feature=share" title="YouTube: Toggle No/All Notes" target="_YouTube"><img width="229" height="133" alt="YouTube: Toggle No/All Notes (Screenshot)" src="https://github.com/user-attachments/assets/e1eb2960-4573-49f6-b72c-b233e0d7e8e2" /></a>
 
 
+***
+
+Playlist with all videos: https://www.youtube.com/playlist?list=PLyz-j7ODaTSxLuCO-MzthdIF-UFuTZMeG
