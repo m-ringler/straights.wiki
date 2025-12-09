@@ -14,3 +14,7 @@ Sometimes you may want to share a partially solved Str8ts with someone else, or 
 
 You can toggle between an empty field and a field filled with all numbers. Simply double-tap the field on a touchscreen or double-click it with a mouse. This action only applies to pristine (untouched) fields and will not affect solved or partially solved fields.
 
+
+<a href="https://youtube.com/shorts/YSdo2CCDZBM?feature=share" title="YouTube: Toggle No/All Notes" target="_YouTube"><img width="229" height="133" alt="YouTube: Toggle No/All Notes (Screenshot)" src="https://github.com/user-attachments/assets/e1eb2960-4573-49f6-b72c-b233e0d7e8e2" /></a>
+
+
