@@ -27,7 +27,7 @@ Want to add a personal touch—or a dash of whimsy—to your Str8ts puzzles? Now
 
 The app will randomly sprinkle these emojis into the black blank fields of your puzzle, turning every game into a playful surprise. It’s a fantastic way to brighten someone’s day—whether you’re sharing a puzzle with friends, family, or colleagues.
 
-**Pro Tip:** Need inspiration for your emoji list? Let a [generative AI chatbot](https://chat.mistral.ai/chat/99a2d08c-d870-429e-b005-b491a625185e) help you create the perfect mix!
+**Pro Tip:** Need inspiration for your emoji list? [Let a generative AI chatbot help you](https://chat.mistral.ai/chat/194c8364-cd6b-4ce8-9976-ae9ef16ecddb) create the perfect mix!
 
 When you [share a link](#share-a-partially-solved-str8ts), your custom emojis will be included, so the fun travels with your puzzle.
 
