@@ -17,13 +17,24 @@ You can toggle between an empty field and a field filled with all numbers. Simpl
 
 <a href="https://youtube.com/shorts/9LNQGBMS0Fw?si=zlvjaBlx1Ua-YsnR" title="YouTube: Toggle No/All Notes" target="_YouTube"><img width="229" height="133" alt="YouTube: Toggle No/All Notes (Screenshot)" src="https://github.com/user-attachments/assets/e1eb2960-4573-49f6-b72c-b233e0d7e8e2" /></a>
 
-# Str8ts with Custom Emojis
+# Spread Joy with Custom Emojis
 
-You can use your own set of emojis in Straights.Web by adding a list of emojis to the URL in the address bar of the web browser: e. g. `&emojis=🐶🐱🐭🐹🐰🦊🐻🐼🐨🐯🦁🐮🐷🐸🐵🐒🦍🐘🦏🦛🦒🦓🦌🦘🐴🦝🦡🦦🦇🐺🐾🐿️🦔🦨🦆🦜🦊🐻‍❄️🐭🐁🐀`. The app will pick a random emoji from this list to decorate the black blank fields in the grid. A nice way to generate such a list is to [ask a generative AI chatbot to produce it](https://chat.mistral.ai/chat/99a2d08c-d870-429e-b005-b491a625185e). The emojis are included when you [share a link](#share-a-partially-solved-str8ts).
+Want to add a personal touch—or a dash of whimsy—to your Str8ts puzzles? Now you can! Simply append a list of your favourite emojis to the URL in your browser’s address bar. For example:
 
-<a href="https://m-ringler.github.io/straights/?code=gEgA3jjCKhBhhLjECiXgogEKjjBiBJX333j3hiXjXghB3i3jC3qY8X4DiDpBiggEDD8BgCJAjCiiAhBgbDkA&emojis=%F0%9F%90%B6%F0%9F%90%B1%F0%9F%90%AD%F0%9F%90%B9%F0%9F%90%B0%F0%9F%A6%8A%F0%9F%90%BB%F0%9F%90%BC%F0%9F%90%A8%F0%9F%90%AF%F0%9F%A6%81%F0%9F%90%AE%F0%9F%90%B7%F0%9F%90%B8%F0%9F%90%B5%F0%9F%90%92%F0%9F%A6%8D%F0%9F%90%98%F0%9F%A6%8F%F0%9F%A6%9B%F0%9F%A6%92%F0%9F%A6%93%F0%9F%A6%8C%F0%9F%A6%98%F0%9F%90%B4%F0%9F%A6%9D%F0%9F%A6%A1%F0%9F%A6%A6%F0%9F%A6%87%F0%9F%90%BA%F0%9F%90%BE%F0%9F%90%BF%EF%B8%8F%F0%9F%A6%94%F0%9F%A6%A8%F0%9F%A6%86%F0%9F%A6%9C%F0%9F%A6%8A%F0%9F%90%BB%E2%80%8D%E2%9D%84%EF%B8%8F%F0%9F%90%AD%F0%9F%90%81%F0%9F%90%80" title="Str8ts with Custom Emojis">
-<img width="361" height="221" alt="image" src="https://github.com/user-attachments/assets/f970c305-5912-42b2-a16f-510e88c2ef04" />
+```
+&emojis=🐶🐱🐭🐹🐰🦊🐻🐼🐨🐯🦁🐮🐷🐸🐵🐒🦍🐘🦏🦛🦒🦓🦌🦘🐴🦝🦡🦦🦇🐺🐾🐿️🦔🦨🦆🦜🦊🐻‍❄️🐭🐁🐀
+```
+
+The app will randomly sprinkle these emojis into the black blank fields of your puzzle, turning every game into a playful surprise. It’s a fantastic way to brighten someone’s day—whether you’re sharing a puzzle with friends, family, or colleagues.
+
+**Pro Tip:** Need inspiration for your emoji list? Let a [generative AI chatbot](https://chat.mistral.ai/chat/99a2d08c-d870-429e-b005-b491a625185e) help you create the perfect mix!
+
+When you [share a link](#share-a-partially-solved-str8ts), your custom emojis will be included, so the fun travels with your puzzle.
+
+<a href="https://mringler.github.io/straights/?code=gEgA3jjCKhBhhLjECiXgogEKjjBiBJX333j3hiXjXghB3i3jC3qY8X4DiDpBiggEDD8BgCJAjCiiAhBgbDkA&emojis=%F0%9F%90%B6%F0%9F%90%B1%F0%9F%90%AD%F0%9F%90%B9%F0%9F%90%B0%F0%9F%A6%8A%F0%9F%90%BB%F0%9F%90%BC%F0%9F%90%A8%F0%9F%90%AF%F0%9F%A6%81%F0%9F%90%AE%F0%9F%90%B7%F0%9F%90%B8%F0%9F%90%B5%F0%9F%90%92%F0%9F%A6%8D%F0%9F%90%98%F0%9F%A6%8F%F0%9F%A6%9B%F0%9F%A6%92%F0%9F%A6%93%F0%9F%A6%8C%F0%9F%A6%98%F0%9F%90%B4%F0%9F%A6%9D%F0%9F%A6%A1%F0%9F%A6%A6%F0%9F%A6%87%F0%9F%90%BA%F0%9F%90%BE%F0%9F%90%BF%EF%B8%8F%F0%9F%A6%94%F0%9F%A6%A8%F0%9F%A6%86%F0%9F%A6%9C%F0%9F%A6%8A%F0%9F%90%BB%E2%80%8D%E2%9D%84%EF%B8%8F%F0%9F%90%AD%F0%9F%90%81%F0%9F%90%80" title="Str8ts with Custom Emojis">
+  <img width="361" height="221" alt="Str8ts with Custom Emojis" src="https://github.com/user-attachments/assets/f970c305-5912-42b2-a16f-510e88c2ef04" />
 </a>
+
 
 
 ***
